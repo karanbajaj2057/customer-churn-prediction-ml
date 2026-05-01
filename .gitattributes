@@ -1,2 +1,30 @@
-# Auto detect text files and perform LF normalization
+# Auto detect text files and normalize line endings
 * text=auto
+
+# Python files
+*.py text eol=lf
+
+# Jupyter Notebook
+*.ipynb text
+
+# CSV files
+*.csv text
+
+# Markdown
+*.md text
+
+# JSON
+*.json text
+
+# Images (binary files)
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Model files (important)
+*.pkl binary
+*.joblib binary
+
+# Prevent diff for model files
+*.pkl -diff
+*.joblib -diff
